@@ -1,2 +1,16 @@
 .vscode
 __pycache__/
+# Python
+.venv/
+__pycache__/
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Angular
+node_modules/
+.angular/
+dist/
